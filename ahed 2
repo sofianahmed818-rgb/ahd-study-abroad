@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AHD Study Abroad</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#0a1931;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:50px;
+    color:#FFD700;
+}
+
+header p{
+    margin-top:10px;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#FFD700;
+    color:#0a1931;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#0a1931;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.countries{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.country{
+    background:#0a1931;
+    color:white;
+    padding:15px 25px;
+    border-radius:10px;
+    font-size:20px;
+}
+
+.contact{
+    background:#0a1931;
+    color:white;
+    text-align:center;
+}
+
+.contact h2{
+    color:#FFD700;
+}
+
+footer{
+    background:#06101f;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>AHD Study Abroad</h1>
+    <p>Your Gateway to Study in Europe</p>
+    <a href="https://wa.me/201131539432" class="btn">
+        Contact on WhatsApp
+    </a>
+</header>
+
+<section>
+    <h2 class="section-title">Study Destinations</h2>
+
+    <div class="countries">
+        <div class="country">🇮🇹 Italy</div>
+        <div class="country">🇷🇴 Romania</div>
+        <div class="country">🇱🇹 Lithuania</div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>University Applications</h3>
+            <p>Support with university applications and admissions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Document Review</h3>
+            <p>Reviewing student documents before submission.</p>
+        </div>
+
+        <div class="card">
+            <h3>Admission Guidance</h3>
+            <p>Helping students choose the right study path.</p>
+        </div>
+
+        <div class="card">
+            <h3>Visa Guidance</h3>
+            <p>General support for visa preparation.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <br>
+
+    <p>📞 WhatsApp: 01131539432</p>
+    <p>📧 Email: ahdstudyabroad@gmail.com</p>
+    <p>📍 Egypt</p>
+
+</section>
+
+<footer>
+    © 2026 AHD Study Abroad. All Rights Reserved.
+</footer>
+
+</body>
+</html>
